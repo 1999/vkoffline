@@ -1,5 +1,5 @@
 ## Что это?
-**VK Offline** - это packaged app для Google Chrome. VK Offline можно установить из [Chrome Web Store](https://chrome.google.com/webstore/detail/vkontakte-offline/jinklgkideaicpdgmomlckebafjfibjk) или со [страницы разработчика](http://staypositive.ru/vkofflineapp-promo).
+**VK Offline** - это packaged app для Google Chrome. VK Offline можно установить из [Chrome Web Store](https://chromewebstore.google.com/detail/vkontakte-offline/jinklgkideaicpdgmomlckebafjfibjk) или со [страницы разработчика](http://staypositive.ru/vkofflineapp-promo).
 
 ## Как начать разрабатывать
 ```bash
@@ -27,7 +27,7 @@ VK Offline работает на Chromium 22 версии и выше. Если 
  * **Можно ли восстановить сообщения, удаленные в ВКонтакте?**
 Вкратце - нет. Но если вы синхронизировали сообщения до удаления на сайте, то они останутся у вас в приложении.
  * **Как запустить приложение при работающем Speed Dial?**
-Расширение Speed Dial не показывает список установленных приложений, поэтому рекомендую вам установить его более функциональные аналоги: [Speed Dial 2 ](https://chrome.google.com/webstore/detail/speed-dial-2/jpfpebmajhhopeonhlcgidhclcccjcik)или [Визуальные Закладки от Яндекса](https://chrome.google.com/webstore/detail/pchfckkccldkbclgdepkaonamkignanh).
+Расширение Speed Dial не показывает список установленных приложений, поэтому рекомендую вам установить его более функциональные аналоги: [Speed Dial 2 ](https://chromewebstore.google.com/detail/speed-dial-2/jpfpebmajhhopeonhlcgidhclcccjcik)или [Визуальные Закладки от Яндекса](https://chromewebstore.google.com/detail/pchfckkccldkbclgdepkaonamkignanh).
  * **Почему не расшифровывается украинская речь?**
 Приложение использует технологию [Google Voice Search](http://en.wikipedia.org/wiki/Google_Voice_Search), которая на данный момент не поддерживает украинский язык.
 

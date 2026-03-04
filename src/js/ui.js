@@ -3035,7 +3035,7 @@ var AppUI = {
 				attachmentListenappOpen.classList.add("active");
 			} else {
 				attachmentListenappInstall.innerHTML = chrome.i18n.getMessage("listenAppInstall").replace("%artist%", audioInfo.artist),
-				attachmentListenappInstall.setAttribute("href", "https://chrome.google.com/webstore/detail/" + App.LISTENAPP_ID);
+				attachmentListenappInstall.setAttribute("href", "https://chromewebstore.google.com/detail/" + App.LISTENAPP_ID);
 				attachmentListenappInstall.addClass("active");
 			}
 
